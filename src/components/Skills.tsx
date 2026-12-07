@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { SKILLS, STACK, EXPERIENCE } from "../data/portfolio";
+import { SKILLS, STACK, EXPERIENCE, CERTIFICATIONS } from "../data/portfolio";
 
 type Skill = (typeof SKILLS)[0];
 
@@ -59,11 +59,9 @@ export default function Skills() {
             FULL STACK
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-            {STACK.map((tech, i) => (
+            {STACK.map((tech) => (
               <span key={tech} className="tag-chip"
-                style={{ fontSize: "11px", padding: "6px 14px", cursor: "default", transition: "border-color 0.2s, color 0.2s" }}
-                onMouseEnter={(e) => { const el = e.target as HTMLElement; const colors = ["#8b5cf6", "#00d4ff", "#f43f5e", "#10b981"]; el.style.borderColor = colors[i % 4]; el.style.color = colors[i % 4]; }}
-                onMouseLeave={(e) => { const el = e.target as HTMLElement; el.style.borderColor = "rgba(255,255,255,0.1)"; el.style.color = "rgba(255,255,255,0.5)"; }}
+                style={{ fontSize: "11px", padding: "6px 14px", cursor: "default" }}
               >
                 {tech}
               </span>
@@ -72,7 +70,7 @@ export default function Skills() {
 
           <div style={{ marginTop: "56px" }}>
             <p style={{ fontFamily: "var(--font-mono)", fontSize: "11px", letterSpacing: "0.15em", color: "rgba(255,255,255,0.2)", marginBottom: "28px" }}>
-              EXPERIENCE
+              EXPERIENCE & EDUCATION
             </p>
             {EXPERIENCE.map((exp) => (
               <div key={exp.company} style={{ display: "flex", alignItems: "flex-start", gap: "16px", marginBottom: "24px" }}>
@@ -80,6 +78,21 @@ export default function Skills() {
                 <div>
                   <div style={{ fontFamily: "var(--font-body)", fontSize: "15px", color: "rgba(255,255,255,0.85)", fontWeight: 500, marginBottom: "2px" }}>{exp.role}</div>
                   <div style={{ fontFamily: "var(--font-mono)", fontSize: "11px", color: "rgba(255,255,255,0.3)", letterSpacing: "0.06em" }}>{exp.company} · {exp.period}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div style={{ marginTop: "56px" }}>
+            <p style={{ fontFamily: "var(--font-mono)", fontSize: "11px", letterSpacing: "0.15em", color: "rgba(255,255,255,0.2)", marginBottom: "28px" }}>
+              CERTIFICATIONS
+            </p>
+            {CERTIFICATIONS.map((cert) => (
+              <div key={cert.code} style={{ display: "flex", alignItems: "flex-start", gap: "16px", marginBottom: "24px" }}>
+                <div style={{ width: "3px", height: "48px", background: cert.color, borderRadius: "100px", opacity: 0.6, flexShrink: 0, marginTop: "4px" }} />
+                <div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: "15px", color: "rgba(255,255,255,0.85)", fontWeight: 500, marginBottom: "2px" }}>{cert.name}</div>
+                  <div style={{ fontFamily: "var(--font-mono)", fontSize: "11px", color: "rgba(255,255,255,0.3)", letterSpacing: "0.06em" }}>{cert.issuer} · {cert.code} · {cert.year}</div>
                 </div>
               </div>
             ))}

@@ -79,25 +79,34 @@ export const PROJECTS: Project[] = [
 export const SKILLS = [
   { name: "React / TypeScript", level: 88, color: "#00d4ff" },
   { name: "JavaScript / HTML / CSS", level: 90, color: "#8b5cf6" },
-  { name: "Swift / iOS", level: 78, color: "#f43f5e" },
-  { name: "Kotlin / Android", level: 72, color: "#10b981" },
+  { name: "C# / .NET", level: 76, color: "#f43f5e" },
+  { name: "Swift / iOS", level: 78, color: "#10b981" },
+  { name: "Kotlin / Android", level: 72, color: "#00d4ff" },
   { name: "Azure / CI/CD", level: 75, color: "#8b5cf6" },
-  { name: "Microsoft Power Platform", level: 76, color: "#00d4ff" },
-  { name: "UX / Figma", level: 80, color: "#f43f5e" },
-  { name: "SQL (MySQL / Postgres)", level: 74, color: "#10b981" },
+  { name: "Microsoft Power Platform", level: 76, color: "#f43f5e" },
+  { name: "UX / Figma", level: 80, color: "#10b981" },
+  { name: "SQL (MySQL / Postgres)", level: 74, color: "#00d4ff" },
 ];
 
 export const STACK = [
-  "React", "TypeScript", "Swift", "Kotlin", "JavaScript",
-  "HTML", "CSS", "Azure", "GitHub Actions", "Supabase",
-  "Figma", "Java", "C#", "MySQL", "Postgres",
-  "Power Automate", "Power Apps", "Power Platform",
+  "React", "TypeScript", "JavaScript", "HTML", "CSS",
+  "C#", ".NET", "Java", "Python", "Node.js",
+  "Swift", "Kotlin", "React Native", "Flutter", "Angular",
+  "Azure", "GitHub Actions", "Supabase", "Firebase",
+  "Power Platform", "Power Automate", "Power Apps", "Copilot Studio",
+  "Claude API", "Figma", "MySQL", "Postgres", "Git",
 ];
 
 export const EXPERIENCE = [
   { role: "Full-Stack & Mobile Developer", company: "Freelance / Projects", period: "2024—present", color: "#8b5cf6" },
   { role: "Bachelor Project — Elivate Group", company: "Høyskolen Kristiania", period: "2026", color: "#00d4ff" },
   { role: "Medical Secretary", company: "Fokus Legesenter", period: "2020—2023", color: "#f43f5e" },
+  { role: "Bachelor in Graphic Design", company: "ESPOL, Ecuador", period: "2003—2006", color: "#10b981" },
+];
+
+export const CERTIFICATIONS = [
+  { name: "Microsoft 365 Copilot & Agents", issuer: "Glasspaper / Microsoft", code: "AB-620T00", year: "2026", color: "#00d4ff" },
+  { name: "Create Agents in Copilot Studio", issuer: "Microsoft Applied Skills", code: "PL-7008", year: "2026", color: "#8b5cf6" },
 ];
 
 export const STATS = [
