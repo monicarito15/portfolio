@@ -17,7 +17,7 @@ export const PROJECTS: Project[] = [
   {
     id: 1,
     title: "BomKalkulator",
-    subtitle: "iOS · Mobile",
+    subtitle: "iOS . Mobile",
     description:
       "iOS app published on the App Store for toll calculation in Norway. The core challenge was designing how to present toll stations visually on a map — making complex road data intuitive and readable for the user. Fetches live data from the NVDB API and visualizes it with MapKit.",
     tags: ["Swift", "MapKit", "NVDB API", "App Store"],
@@ -30,7 +30,7 @@ export const PROJECTS: Project[] = [
   {
     id: 2,
     title: "Sensor Dashboard",
-    subtitle: "Frontend · React",
+    subtitle: "Frontend . React",
     description:
       "Real-time sensor monitoring dashboard built for Elivate Group as a bachelor project. Focused on performance optimization and REST API integration.",
     tags: ["React", "TypeScript", "REST API", "Charts"],
@@ -40,7 +40,7 @@ export const PROJECTS: Project[] = [
   {
     id: 3,
     title: "Video Portal",
-    subtitle: "Full-Stack · Azure",
+    subtitle: "Fullstack . Azure",
     description:
       "B2C video streaming portal with Google OAuth, Stripe payments and Azure Blob Storage. Automated deployment via GitHub Actions CI/CD.",
     tags: ["React", "TypeScript", "Azure", "Supabase", "Stripe"],
@@ -53,7 +53,7 @@ export const PROJECTS: Project[] = [
   {
     id: 4,
     title: "AI Chatbot",
-    subtitle: "AI · Full-Stack",
+    subtitle: "AI . Fullstack",
     description:
       "Conversational AI chatbot built with the Claude API, secured via Azure Functions to protect API keys. Designed as a demo for internal organizational use cases.",
     tags: ["React", "Claude API", "Azure Functions", "TypeScript"],
@@ -66,7 +66,7 @@ export const PROJECTS: Project[] = [
   {
     id: 5,
     title: "AI Job Search Agent",
-    subtitle: "AI · Autonomous Agent",
+    subtitle: "AI . Autonomous Agent",
     description:
       "Autonomous agent built in TypeScript that searches job listings on finn.no, nav.no and LinkedIn, fetches company data, and generates structured overviews of requirements and matches. Uses the Claude API in an agentic loop.",
     tags: ["TypeScript", "Claude API", "Node.js", "Agents"],

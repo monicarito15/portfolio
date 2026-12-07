@@ -8,7 +8,7 @@ function ProjectCard({ project }: { project: Project }) {
     <div className="bento-card glow-card"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      style={{ padding: "36px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", cursor: "default", position: "relative", overflow: "hidden" }}
+      style={{ padding: "24px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", cursor: "default", position: "relative", overflow: "hidden" }}
     >
       <div style={{ position: "absolute", top: "-50%", right: "-30%", width: "60%", height: "80%", borderRadius: "50%", background: `radial-gradient(ellipse, ${project.accent}18 0%, transparent 70%)`, filter: "blur(30px)", opacity: hovered ? 1 : 0, transition: "opacity 0.5s ease", pointerEvents: "none" }} />
       <div>
@@ -20,7 +20,7 @@ function ProjectCard({ project }: { project: Project }) {
             {project.year}
           </span>
         </div>
-        <h3 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(24px, 3vw, 36px)", fontWeight: 400, lineHeight: 1.1, letterSpacing: "-0.02em", color: "#eeeef8", marginBottom: "16px" }}>
+        <h3 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(18px, 2vw, 26px)", fontWeight: 400, lineHeight: 1.1, letterSpacing: "-0.02em", color: "#eeeef8", marginBottom: "12px" }}>
           {project.title}
         </h3>
         <p style={{ fontFamily: "var(--font-body)", fontSize: "14px", lineHeight: 1.7, color: "rgba(255,255,255,0.38)", fontWeight: 300 }}>

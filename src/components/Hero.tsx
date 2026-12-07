@@ -21,15 +21,15 @@ export default function Hero() {
       </div>
 
       <div className="fade-up" style={{ animationDelay: "0.5s", display: "flex", alignItems: "center", gap: "16px", marginBottom: "48px" }}>
-        <span style={{ fontFamily: "var(--font-mono)", fontSize: "13px", color: "rgba(139,92,246,0.8)", letterSpacing: "0.1em" }}>FULL-STACK</span>
-        <span style={{ color: "rgba(255,255,255,0.15)", fontSize: "18px" }}>|</span>
+        <span style={{ fontFamily: "var(--font-mono)", fontSize: "13px", color: "rgba(139,92,246,0.8)", letterSpacing: "0.1em" }}>FULLSTACK</span>
+        <span style={{ color: "rgba(255,255,255,0.15)", fontSize: "18px" }}>.</span>
         <span style={{ fontFamily: "var(--font-mono)", fontSize: "13px", color: "rgba(0,212,255,0.8)", letterSpacing: "0.1em" }}>MOBILE</span>
-        <span style={{ color: "rgba(255,255,255,0.15)", fontSize: "18px" }}>|</span>
+        <span style={{ color: "rgba(255,255,255,0.15)", fontSize: "18px" }}>.</span>
         <span style={{ fontFamily: "var(--font-mono)", fontSize: "13px", color: "rgba(244,63,94,0.8)", letterSpacing: "0.1em" }}>DEVELOPER</span>
       </div>
 
       <p className="fade-up" style={{ animationDelay: "0.6s", fontFamily: "var(--font-body)", fontSize: "17px", lineHeight: 1.7, color: "rgba(255,255,255,0.42)", maxWidth: "480px", marginBottom: "56px", fontWeight: 300 }}>
-        I build digital solutions that bridge technology and human needs — from iOS apps to web platforms and AI integrations.
+        I build digital solutions that bridge technology and human needs, from iOS apps to web platforms and AI integrations.
       </p>
 
       <div className="fade-up" style={{ animationDelay: "0.7s", display: "flex", gap: "16px", flexWrap: "wrap" }}>
