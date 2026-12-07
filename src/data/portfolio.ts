@@ -105,8 +105,7 @@ export const EXPERIENCE = [
 ];
 
 export const CERTIFICATIONS = [
-  { name: "Microsoft 365 Copilot & Agents", issuer: "Glasspaper / Microsoft", code: "AB-620T00", year: "2026", color: "#00d4ff" },
-  { name: "Create Agents in Copilot Studio", issuer: "Microsoft Applied Skills", code: "PL-7008", year: "2026", color: "#8b5cf6" },
+  { name: "Microsoft 365 Copilot & Agents", issuer: "Glasspaper / Microsoft", code: "AB-620T00", year: "Nov 2026", color: "#00d4ff" },
 ];
 
 export const STATS = [
