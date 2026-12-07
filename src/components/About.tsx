@@ -24,7 +24,7 @@ export default function About() {
             I'm a full-stack developer based in Trondheim, Norway, with a bachelor's degree in frontend and mobile development from Høyskolen Kristiania, and a background in graphic design that shapes how I think about every interface I build.
           </p>
           <p style={{ fontFamily: "var(--font-body)", fontSize: "16px", lineHeight: 1.8, color: "rgba(255,255,255,0.45)", marginBottom: "24px", fontWeight: 300 }}>
-            I work with React, TypeScript and Azure, and use AI tools like Claude Code actively in my development process. I care about understanding the full picture — from architecture and design to finished product.
+            I work with React, TypeScript and Azure, and use AI tools like Claude Code actively in my development process. I care about understanding the full picture. From architecture and design to finished product.
           </p>
           <p style={{ fontFamily: "var(--font-body)", fontSize: "16px", lineHeight: 1.8, color: "rgba(255,255,255,0.45)", fontWeight: 300 }}>
             I'm especially drawn to <span style={{ color: "rgba(139,92,246,0.9)" }}>automation</span> and <span style={{ color: "rgba(0,212,255,0.9)" }}>AI-driven development</span>, building smarter tools and processes that make a real difference.

@@ -1,4 +1,4 @@
-export const NAV_LINKS = ["About", "Projects", "Skills", "Contact"];
+export const NAV_LINKS = ["About", "Projects", "Skills", "Experience", "Contact"];
 
 export type Project = {
   id: number;
@@ -98,10 +98,41 @@ export const STACK = [
 ];
 
 export const EXPERIENCE = [
-  { role: "Full-Stack & Mobile Developer", company: "Freelance / Projects", period: "2024—present", color: "#8b5cf6" },
-  { role: "Bachelor Project — Elivate Group", company: "Høyskolen Kristiania", period: "2026", color: "#00d4ff" },
-  { role: "Medical Secretary", company: "Fokus Legesenter", period: "2020—2023", color: "#f43f5e" },
-  { role: "Bachelor in Graphic Design", company: "ESPOL, Ecuador", period: "2003—2006", color: "#10b981" },
+  {
+    role: "Full-Stack & Mobile Developer",
+    company: "Freelance / Own projects",
+    period: "2023 . 2026",
+    color: "#8b5cf6",
+    description: "iOS, web and AI projects. From an App Store release to Azure-hosted platforms with CI/CD, TypeScript and the Claude API.",
+  },
+  {
+    role: "Bachelor Project . Elivate Group",
+    company: "Høyskolen Kristiania",
+    period: "2026",
+    color: "#00d4ff",
+    description: "Built a real-time sensor monitoring dashboard in React and TypeScript, with a focus on performance and REST API integration.",
+  },
+  {
+    role: "Waiter · Childcare Assistant · Beauty Therapist",
+    company: "Various roles",
+    period: "2009 . 2018",
+    color: "#8b5cf6",
+    description: "Varied roles in service, care and beauty. Broad experience working with people, communication and hands-on problem solving.",
+  },
+  {
+    role: "Medical Secretary",
+    company: "Fokus Legesenter",
+    period: "2020 . 2023",
+    color: "#f43f5e",
+    description: "Daily work with the systems healthcare runs on. Where my interest in building better ones started.",
+  },
+  {
+    role: "Bachelor in Graphic Design",
+    company: "ESPOL, Ecuador",
+    period: "2003 . 2006",
+    color: "#10b981",
+    description: "Foundation in visual communication, layout and design thinking that still shapes how I approach every interface.",
+  },
 ];
 
 export const CERTIFICATIONS = [

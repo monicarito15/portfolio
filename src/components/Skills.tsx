@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { SKILLS, STACK, EXPERIENCE, CERTIFICATIONS } from "../data/portfolio";
+import { SKILLS, STACK, CERTIFICATIONS } from "../data/portfolio";
 
 type Skill = (typeof SKILLS)[0];
 
@@ -65,21 +65,6 @@ export default function Skills() {
               >
                 {tech}
               </span>
-            ))}
-          </div>
-
-          <div style={{ marginTop: "56px" }}>
-            <p style={{ fontFamily: "var(--font-mono)", fontSize: "11px", letterSpacing: "0.15em", color: "rgba(255,255,255,0.2)", marginBottom: "28px" }}>
-              EXPERIENCE & EDUCATION
-            </p>
-            {EXPERIENCE.map((exp) => (
-              <div key={exp.company} style={{ display: "flex", alignItems: "flex-start", gap: "16px", marginBottom: "24px" }}>
-                <div style={{ width: "3px", height: "48px", background: exp.color, borderRadius: "100px", opacity: 0.6, flexShrink: 0, marginTop: "4px" }} />
-                <div>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: "15px", color: "rgba(255,255,255,0.85)", fontWeight: 500, marginBottom: "2px" }}>{exp.role}</div>
-                  <div style={{ fontFamily: "var(--font-mono)", fontSize: "11px", color: "rgba(255,255,255,0.3)", letterSpacing: "0.06em" }}>{exp.company} · {exp.period}</div>
-                </div>
-              </div>
             ))}
           </div>
 

@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="hero-section" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "flex-start", padding: "0 max(48px, calc((100vw - 1152px)/2))", position: "relative", zIndex: 1 }}>
+    <section className="hero-section" style={{ minHeight: "auto", display: "flex", flexDirection: "column", justifyContent: "flex-start", alignItems: "flex-start", padding: "max(140px, 22vh) max(48px, calc((100vw - 1152px)/2)) 100px", position: "relative", zIndex: 1 }}>
       <div className="fade-up" style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "40px", animationDelay: "0.1s" }}>
         <span className="pulse-dot" style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#10b981", display: "inline-block" }} />
         <span style={{ fontFamily: "var(--font-mono)", fontSize: "12px", color: "rgba(255,255,255,0.4)", letterSpacing: "0.1em" }}>
@@ -29,7 +29,7 @@ export default function Hero() {
       </div>
 
       <p className="fade-up" style={{ animationDelay: "0.6s", fontFamily: "var(--font-body)", fontSize: "17px", lineHeight: 1.7, color: "rgba(255,255,255,0.42)", maxWidth: "480px", marginBottom: "56px", fontWeight: 300 }}>
-        I build digital solutions that bridge technology and human needs, from iOS apps to web platforms and AI integrations.
+        Full-stack developer with a designer's eye. iOS apps, web platforms and AI tools.
       </p>
 
       <div className="fade-up" style={{ animationDelay: "0.7s", display: "flex", gap: "16px", flexWrap: "wrap" }}>
