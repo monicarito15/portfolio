@@ -10,6 +10,7 @@ export type Project = {
   year: string;
   url?: string;
   urlLabel?: string;
+  githubUrl?: string;
 };
 
 export const PROJECTS: Project[] = [
@@ -18,12 +19,13 @@ export const PROJECTS: Project[] = [
     title: "BomKalkulator",
     subtitle: "iOS · Mobile",
     description:
-      "iOS app for route calculation and toll estimation, published on the App Store. Fetches live road data from the Norwegian Public Road Administration (NVDB) API and visualizes it with MapKit.",
+      "iOS app published on the App Store for toll calculation in Norway. The core challenge was designing how to present toll stations visually on a map — making complex road data intuitive and readable for the user. Fetches live data from the NVDB API and visualizes it with MapKit.",
     tags: ["Swift", "MapKit", "NVDB API", "App Store"],
     accent: "#00d4ff",
-    year: "2025",
+    year: "2026",
     url: "https://apps.apple.com/no/app/bomkalkulator/id6763222702",
     urlLabel: "View on App Store · iOS only",
+    githubUrl: "https://github.com/monicarito15/BomKalkulator",
   },
   {
     id: 2,
@@ -44,6 +46,9 @@ export const PROJECTS: Project[] = [
     tags: ["React", "TypeScript", "Azure", "Supabase", "Stripe"],
     accent: "#f43f5e",
     year: "2026",
+    url: "https://lemon-grass-0fa3f7310.7.azurestaticapps.net/",
+    urlLabel: "View live demo",
+    githubUrl: "https://github.com/monicarito15/artist-portal",
   },
   {
     id: 4,
@@ -54,6 +59,20 @@ export const PROJECTS: Project[] = [
     tags: ["React", "Claude API", "Azure Functions", "TypeScript"],
     accent: "#10b981",
     year: "2026",
+    url: "https://www.carolinamera.com",
+    urlLabel: "Try it — robot button bottom right ↗",
+    githubUrl: "https://github.com/monicarito15/portfolio",
+  },
+  {
+    id: 5,
+    title: "AI Job Search Agent",
+    subtitle: "AI · Autonomous Agent",
+    description:
+      "Autonomous agent built in TypeScript that searches job listings on finn.no, nav.no and LinkedIn, fetches company data, and generates structured overviews of requirements and matches. Uses the Claude API in an agentic loop.",
+    tags: ["TypeScript", "Claude API", "Node.js", "Agents"],
+    accent: "#f59e0b",
+    year: "2026",
+    githubUrl: "https://github.com/monicarito15/ai-job-search-agent",
   },
 ];
 
